@@ -1,0 +1,198 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Public attack IP aggregate record",
+  "type": "object",
+  "required": [
+    "ip",
+    "ip_version",
+    "permanent",
+    "currently_permanently_blocked",
+    "tier",
+    "confidence",
+    "first_seen_utc",
+    "last_seen_utc",
+    "attack_events_total",
+    "event_counts",
+    "activity_by_day_utc",
+    "evidence_sources",
+    "blocklist_sources",
+    "reverse_dns",
+    "tor_exit_node",
+    "network_tags",
+    "timeline_utc"
+  ],
+  "properties": {
+    "ip": {
+      "type": "string"
+    },
+    "ip_version": {
+      "type": "integer",
+      "enum": [
+        4,
+        6
+      ]
+    },
+    "permanent": {
+      "type": "boolean"
+    },
+    "currently_permanently_blocked": {
+      "type": "boolean"
+    },
+    "tier": {
+      "type": "string",
+      "enum": [
+        "high",
+        "medium",
+        "probe_only",
+        "unverified"
+      ]
+    },
+    "confidence": {
+      "type": "string",
+      "enum": [
+        "high",
+        "medium",
+        "low",
+        "unverified"
+      ]
+    },
+    "first_seen_utc": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "last_seen_utc": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ledger_first_seen_date": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ledger_last_seen_date": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "attack_events_total": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "event_counts": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "activity_by_day_utc": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "evidence_sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "blocklist_sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "ids_alerts_reported": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "country": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "region": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "city": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "asn": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "asn_org": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "reverse_dns": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "tor_exit_node": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "network_tags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "tor_exit_node",
+          "scanner_or_research_organization",
+          "hosting_or_cloud_network"
+        ]
+      }
+    },
+    "timeline_utc": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "ts",
+          "category"
+        ],
+        "properties": {
+          "ts": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "timeline_truncated": {
+      "type": "boolean"
+    },
+    "notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}

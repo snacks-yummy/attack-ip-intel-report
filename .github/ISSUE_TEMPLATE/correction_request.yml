@@ -1,0 +1,46 @@
+name: Correction / Removal Request
+description: Report a false positive, incorrect record, or privacy concern.
+title: "[Correction] <IP> - <short reason>"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not paste sensitive victim/server data, credentials, or private raw logs here.
+        For privacy/security-sensitive requests, use GitHub private vulnerability reporting if available, or open a minimal Issue asking for a private channel.
+  - type: input
+    id: ip
+    attributes:
+      label: IP address
+      description: The IPv4 or IPv6 address listed in the dataset
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Request type
+      options:
+        - False positive / benign activity
+        - Incorrect data (tier, counts, ASN/PTR, tags, description)
+        - Privacy / removal request
+        - Other correction
+    validations:
+      required: true
+  - type: input
+    id: fields
+    attributes:
+      label: Affected fields
+      description: e.g. tier, event_counts, network_tags, reverse_dns, asn_org
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Rationale and public evidence
+      description: Explain why, citing publicly verifiable sources where possible. Do not include private data.
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Acknowledgement
+      options:
+        - label: I understand this request will be reviewed and may be publicly discussed unless it is privacy/security sensitive.
+          required: true

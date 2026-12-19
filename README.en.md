@@ -13,13 +13,13 @@
 
 ## Current data (SUMMARY)
 
-- Generated at (UTC): `2026-12-18T03:34:52Z`
-- Permanent-ban IPs: **4781** (IPv4 4757 / IPv6 24), still in blocklists: **4710**
-- IPs with event logs: **2216**; legacy without event logs: **2565**
-- Known observed events: **13957**, time range `2026-11-21T16:10:42Z` → `2026-12-18T03:32:01Z`
-- Evidence tiers: high **135** / medium **570** / probe_only **1511** / unverified **2565**
+- Generated at (UTC): `2026-12-19T03:41:22Z`
+- Permanent-ban IPs: **5000** (IPv4 4975 / IPv6 25), still in blocklists: **4930**
+- IPs with event logs: **2435**; legacy without event logs: **2565**
+- Known observed events: **14685**, time range `2026-11-21T16:10:42Z` → `2026-12-19T03:38:13Z`
+- Evidence tiers: high **140** / medium **619** / probe_only **1676** / unverified **2565**
 
-Latest summary report: [`reports/2026-12-18-summary.en.md`](reports/2026-12-18-summary.en.md) (Chinese: [`reports/2026-12-18-summary.zh.md`](reports/2026-12-18-summary.zh.md)).
+Latest summary report: [`reports/2026-12-19-summary.en.md`](reports/2026-12-19-summary.en.md) (Chinese: [`reports/2026-12-19-summary.zh.md`](reports/2026-12-19-summary.zh.md)).
 
 ## Data files
 
@@ -30,7 +30,7 @@ Latest summary report: [`reports/2026-12-18-summary.en.md`](reports/2026-12-18-s
 | [`data/stats.json`](data/stats.json) | Aggregate stats, top countries/ASNs/IPs, time range |
 | [`data/scanner_networks.json`](data/scanner_networks.json) | Network-level CIDR blocklist entries (not single-host attribution) |
 | [`data/corrections.json`](data/corrections.json) | Public correction/removal log (privacy-minimized) |
-| [`reports/2026-12-18-summary.en.md`](reports/2026-12-18-summary.en.md) | Auto-generated human-readable summary |
+| [`reports/2026-12-19-summary.en.md`](reports/2026-12-19-summary.en.md) | Auto-generated human-readable summary |
 | [`schema/ips.schema.json`](schema/ips.schema.json) | JSON Schema (field constraints) |
 | [`scripts/validate.py`](scripts/validate.py) | Data integrity/privacy baseline validator |
 

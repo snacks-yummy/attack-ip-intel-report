@@ -2,6 +2,8 @@
 
 [中文](README.md) | **English**
 
+**Live dashboard (mobile-friendly):** <https://snacks-yummy.github.io/attack-ip-intel-report/> — filter by IP, country, ASN, or event type.
+
 > A **privacy-minimized** public threat-intelligence dataset: per-IP observed attack/probe behavior, event counts, UTC time range and time points, evidence tier, country/ASN.
 > **No** operator/server identifiers, domains, URLs, request content, accounts, credentials, configuration, or other sensitive information are published.
 

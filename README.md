@@ -4,6 +4,8 @@
 
 [![validate](https://github.com/snacks-yummy/attack-ip-intel-report/actions/workflows/validate.yml/badge.svg)](https://github.com/snacks-yummy/attack-ip-intel-report/actions/workflows/validate.yml)
 
+**在线看板（手机 / 电脑）**：<https://snacks-yummy.github.io/attack-ip-intel-report/> — 可按 IP、国家/地区、ASN、事件类型筛选。
+
 > 一个**隐私最小化**的公开威胁情报数据集：按 IP 汇总可观察到的攻击/探测行为、事件次数、UTC 时间范围与时间点、证据等级、归属国家/ASN。
 > **不发布**任何运营者/服务器标识、域名、URL、请求内容、账号、凭证、配置或其他敏感信息。
 

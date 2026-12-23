@@ -1,33 +1,33 @@
 {
-  "generated_at_utc": "2026-12-22T03:38:12Z",
+  "generated_at_utc": "2026-12-23T03:35:00Z",
   "dataset_version": "1.1",
   "scope": "Aggregated observations from a single internet-facing deployment; not a global census.",
-  "total_ips": 5879,
-  "ipv4": 5842,
-  "ipv6": 37,
-  "currently_permanently_blocked": 5817,
-  "ips_with_event_records": 3243,
-  "ips_without_event_records": 2636,
+  "total_ips": 6085,
+  "ipv4": 6047,
+  "ipv6": 38,
+  "currently_permanently_blocked": 6023,
+  "ips_with_event_records": 3441,
+  "ips_without_event_records": 2644,
   "by_tier": {
-    "high": 151,
-    "medium": 733,
-    "probe_only": 2359,
-    "unverified": 2636
+    "high": 153,
+    "medium": 739,
+    "probe_only": 2549,
+    "unverified": 2644
   },
-  "event_counts_total": 17285,
+  "event_counts_total": 17925,
   "event_counts_by_category": {
-    "honeypot_interaction": 116,
+    "honeypot_interaction": 117,
     "ids_alert": 88,
     "ids_port_scan": 6,
-    "ids_reputation_block": 2739,
+    "ids_reputation_block": 2813,
     "ids_web_attack": 2,
-    "multi_signal_autoban": 525,
-    "port_probe": 2612,
-    "port_probe_packet": 11196,
+    "multi_signal_autoban": 541,
+    "port_probe": 2808,
+    "port_probe_packet": 11549,
     "waf_threat_intel_match": 1
   },
   "observation_first_event_utc": "2026-11-21T16:10:42Z",
-  "observation_last_event_utc": "2026-12-22T03:34:00Z",
+  "observation_last_event_utc": "2026-12-23T03:08:00Z",
   "activity_by_day_utc": {
     "2026-11-21": 42,
     "2026-11-22": 644,
@@ -59,37 +59,42 @@
     "2026-12-18": 649,
     "2026-12-19": 1326,
     "2026-12-20": 708,
-    "2026-12-21": 496,
-    "2026-12-22": 24
+    "2026-12-21": 686,
+    "2026-12-22": 452,
+    "2026-12-23": 22
   },
   "top_countries": [
     {
       "country": "US",
-      "ips": 1190
+      "ips": 1235
     },
     {
       "country": "CN",
-      "ips": 747
+      "ips": 796
     },
     {
       "country": "SG",
-      "ips": 484
+      "ips": 506
     },
     {
       "country": "NL",
-      "ips": 330
+      "ips": 333
     },
     {
       "country": "AR",
-      "ips": 258
+      "ips": 260
     },
     {
       "country": "DE",
-      "ips": 218
+      "ips": 223
     },
     {
       "country": "HK",
-      "ips": 182
+      "ips": 185
+    },
+    {
+      "country": "IN",
+      "ips": 168
     },
     {
       "country": "BD",
@@ -97,19 +102,15 @@
     },
     {
       "country": "FR",
-      "ips": 135
+      "ips": 136
     },
     {
       "country": "BR",
-      "ips": 126
-    },
-    {
-      "country": "IN",
-      "ips": 125
+      "ips": 129
     },
     {
       "country": "GB",
-      "ips": 119
+      "ips": 120
     },
     {
       "country": "VE",
@@ -117,19 +118,19 @@
     },
     {
       "country": "BG",
-      "ips": 79
-    },
-    {
-      "country": "ID",
-      "ips": 71
+      "ips": 82
     },
     {
       "country": "CA",
-      "ips": 70
+      "ips": 73
+    },
+    {
+      "country": "ID",
+      "ips": 73
     },
     {
       "country": "BE",
-      "ips": 70
+      "ips": 71
     },
     {
       "country": "CO",
@@ -137,18 +138,18 @@
     },
     {
       "country": "RU",
-      "ips": 63
+      "ips": 64
     },
     {
       "country": "JP",
-      "ips": 59
+      "ips": 61
     }
   ],
   "top_asn": [
     {
       "asn": 14061,
       "org": "DigitalOcean, LLC",
-      "ips": 458
+      "ips": 521
     },
     {
       "asn": 45102,
@@ -158,17 +159,17 @@
     {
       "asn": 14618,
       "org": "Amazon.com, Inc.",
-      "ips": 163
-    },
-    {
-      "asn": 8075,
-      "org": "Microsoft Corporation",
-      "ips": 151
+      "ips": 183
     },
     {
       "asn": 55960,
       "org": "Beijing Guanghuan Xinwang Digital",
-      "ips": 139
+      "ips": 162
+    },
+    {
+      "asn": 8075,
+      "org": "Microsoft Corporation",
+      "ips": 152
     },
     {
       "asn": 396982,
@@ -178,7 +179,7 @@
     {
       "asn": 37963,
       "org": "Hangzhou Alibaba Advertising Co.,Ltd.",
-      "ips": 109
+      "ips": 111
     },
     {
       "asn": 212238,
@@ -188,47 +189,47 @@
     {
       "asn": 10617,
       "org": "SION S.A",
-      "ips": 97
+      "ips": 98
     },
     {
       "asn": 63949,
       "org": "Akamai Connected Cloud",
-      "ips": 81
-    },
-    {
-      "asn": 9009,
-      "org": "M247 Europe SRL",
-      "ips": 77
-    },
-    {
-      "asn": 213412,
-      "org": "ONYPHE SAS",
-      "ips": 76
+      "ips": 83
     },
     {
       "asn": 4837,
       "org": "CHINA UNICOM China169 Backbone",
-      "ips": 74
+      "ips": 80
+    },
+    {
+      "asn": 9009,
+      "org": "M247 Europe SRL",
+      "ips": 79
+    },
+    {
+      "asn": 213412,
+      "org": "ONYPHE SAS",
+      "ips": 77
     },
     {
       "asn": 15169,
       "org": "Google LLC",
-      "ips": 68
+      "ips": 70
     },
     {
       "asn": 9808,
       "org": "China Mobile Communications Group Co., Ltd.",
-      "ips": 67
+      "ips": 69
     },
     {
       "asn": 132203,
       "org": "Tencent Building, Kejizhongyi Avenue",
-      "ips": 59
+      "ips": 63
     },
     {
       "asn": 4134,
       "org": "Chinanet",
-      "ips": 46
+      "ips": 48
     },
     {
       "asn": 51396,
@@ -250,9 +251,9 @@
     {
       "ip": "141.98.83.48",
       "tier": "high",
-      "events": 905,
+      "events": 908,
       "first_seen_utc": "2026-11-22T03:03:41Z",
-      "last_seen_utc": "2026-12-21T20:00:05Z",
+      "last_seen_utc": "2026-12-22T20:00:09Z",
       "country": "PA",
       "asn_org": "Flyservers S.A."
     },
@@ -268,36 +269,36 @@
     {
       "ip": "45.138.12.216",
       "tier": "high",
-      "events": 423,
+      "events": 424,
       "first_seen_utc": "2026-11-22T00:53:35Z",
-      "last_seen_utc": "2026-12-20T16:24:29Z",
+      "last_seen_utc": "2026-12-22T09:21:40Z",
       "country": "LT",
       "asn_org": "Tc Datacenter Limited"
     },
     {
       "ip": "45.138.12.215",
       "tier": "high",
-      "events": 391,
+      "events": 392,
       "first_seen_utc": "2026-11-22T01:50:53Z",
-      "last_seen_utc": "2026-12-20T17:59:55Z",
+      "last_seen_utc": "2026-12-22T09:22:11Z",
       "country": "LT",
       "asn_org": "Tc Datacenter Limited"
     },
     {
       "ip": "45.138.12.217",
       "tier": "high",
-      "events": 368,
+      "events": 369,
       "first_seen_utc": "2026-11-22T00:53:15Z",
-      "last_seen_utc": "2026-12-20T18:00:26Z",
+      "last_seen_utc": "2026-12-22T09:57:47Z",
       "country": "LT",
       "asn_org": "Tc Datacenter Limited"
     },
     {
       "ip": "45.198.224.125",
       "tier": "high",
-      "events": 239,
+      "events": 248,
       "first_seen_utc": "2026-11-21T17:38:32Z",
-      "last_seen_utc": "2026-12-21T20:00:05Z",
+      "last_seen_utc": "2026-12-22T20:00:09Z",
       "country": "US",
       "asn_org": "Vpsvault.host Ltd"
     },
@@ -313,18 +314,18 @@
     {
       "ip": "185.224.128.16",
       "tier": "high",
-      "events": 195,
+      "events": 200,
       "first_seen_utc": "2026-11-21T17:27:29Z",
-      "last_seen_utc": "2026-12-21T20:00:05Z",
+      "last_seen_utc": "2026-12-22T20:00:09Z",
       "country": "NL",
       "asn_org": "Alsycon B.V."
     },
     {
       "ip": "77.90.185.78",
       "tier": "high",
-      "events": 171,
+      "events": 177,
       "first_seen_utc": "2026-11-21T19:30:53Z",
-      "last_seen_utc": "2026-12-21T20:00:05Z",
+      "last_seen_utc": "2026-12-22T20:00:09Z",
       "country": "DE",
       "asn_org": "Iic Rail Limited"
     },
@@ -358,9 +359,9 @@
     {
       "ip": "192.207.105.196",
       "tier": "high",
-      "events": 121,
+      "events": 124,
       "first_seen_utc": "2026-11-21T18:34:26Z",
-      "last_seen_utc": "2026-12-21T02:26:30Z",
+      "last_seen_utc": "2026-12-22T20:00:09Z",
       "country": "US",
       "asn_org": "OVH SAS"
     },
@@ -421,16 +422,16 @@
     {
       "ip": "45.74.28.2",
       "tier": "high",
-      "events": 71,
+      "events": 76,
       "first_seen_utc": "2026-11-21T22:52:29Z",
-      "last_seen_utc": "2026-12-21T20:00:05Z",
+      "last_seen_utc": "2026-12-22T20:00:09Z",
       "country": "US",
       "asn_org": "SULAVI LTD"
     }
   ],
   "network_tags": {
-    "hosting_or_cloud_network": 2128,
-    "scanner_or_research_organization": 283,
+    "hosting_or_cloud_network": 2257,
+    "scanner_or_research_organization": 285,
     "tor_exit_node": 114
   },
   "tor_exit_list_loaded": true

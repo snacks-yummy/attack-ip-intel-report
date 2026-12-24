@@ -1,6 +1,6 @@
 {
   "description": "Network-level blocklist entries. A CIDR entry is not a single host attribution.",
-  "generated_at_utc": "2026-12-23T03:35:00Z",
+  "generated_at_utc": "2026-12-24T03:36:48Z",
   "count": 14,
   "cidrs": [
     "141.98.83.0/24",

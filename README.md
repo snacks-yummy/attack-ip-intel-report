@@ -17,13 +17,13 @@
 
 ## 当前数据（SUMMARY）
 
-- 生成时间（UTC）：`2026-12-24T03:36:47Z`
-- 永久封禁 IP：**6269**（IPv4 6231 / IPv6 38），当前仍在封禁集合：**6207**
-- 有事件日志记录：**3608**；历史封禁（无事件日志）：**2661**
-- 已知观测事件：**18465**，时间范围 `2026-11-21T16:10:42Z` → `2026-12-24T03:13:40Z`
-- 证据等级：high **160** / medium **741** / probe_only **2707** / unverified **2661**
+- 生成时间（UTC）：`2026-12-25T03:34:07Z`
+- 永久封禁 IP：**6447**（IPv4 6408 / IPv6 39），当前仍在封禁集合：**6385**
+- 有事件日志记录：**3772**；历史封禁（无事件日志）：**2675**
+- 已知观测事件：**18934**，时间范围 `2026-11-21T16:10:42Z` → `2026-12-25T03:10:15Z`
+- 证据等级：high **162** / medium **750** / probe_only **2860** / unverified **2675**
 
-最近汇总报告见 [`reports/2026-12-24-summary.zh.md`](reports/2026-12-24-summary.zh.md)。
+最近汇总报告见 [`reports/2026-12-25-summary.zh.md`](reports/2026-12-25-summary.zh.md)。
 
 ## 数据文件
 
@@ -34,7 +34,7 @@
 | [`data/stats.json`](data/stats.json) | 汇总统计、Top 国家/ASN、Top IP、时间范围 |
 | [`data/scanner_networks.json`](data/scanner_networks.json) | 网络级 CIDR 封禁项（非单主机归因） |
 | [`data/corrections.json`](data/corrections.json) | 更正/移除公开记录（隐私最小化） |
-| [`reports/2026-12-24-summary.zh.md`](reports/2026-12-24-summary.zh.md) | 自动生成的人读汇总报告 |
+| [`reports/2026-12-25-summary.zh.md`](reports/2026-12-25-summary.zh.md) | 自动生成的人读汇总报告 |
 | [`schema/ips.schema.json`](schema/ips.schema.json) | JSON Schema（字段约束） |
 | [`scripts/validate.py`](scripts/validate.py) | 数据完整性/隐私基线校验器 |
 
